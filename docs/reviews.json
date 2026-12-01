@@ -1,16 +1,34 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T13:10:11Z",
+  "updated_at": "2026-12-01T20:39:15Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
     "name": "Full Flight Sim - A320 Flugsimulator",
     "rating_avg": 5.0,
-    "rating_count": 320,
+    "rating_count": 321,
     "google_url": "https://maps.google.com/maps?cid=16269910598960331162",
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
   "reviews": [
+    {
+      "id": "AbFvOqk2mYQxxJSr2oJl90D6_nqQj_eZOLtDmN63b_tAsniHmoypkNNDHlnBBoprjoVtJYUpFvNCBQ",
+      "author": {
+        "name": "Christian Neumann",
+        "initial": "C",
+        "avatar_url": "avatars/8e6894a5dcafbfdcfd8355e53273b056112e87f7.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-01",
+      "date_display": "1 Dezember 2026",
+      "text": "Sehr professionell und empfehlenswert!",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
     {
       "id": "AbFvOqlrgrd-2fUr_mR_UeUDmc8whZ34IeTYOvIOxutStMjTzVorFsRJYeDxHEJ5cGw-gkU1sTb0pw",
       "author": {
