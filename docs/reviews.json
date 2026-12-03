@@ -1,16 +1,34 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T20:39:15Z",
+  "updated_at": "2026-12-03T01:49:45Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
     "name": "Full Flight Sim - A320 Flugsimulator",
     "rating_avg": 5.0,
-    "rating_count": 321,
+    "rating_count": 322,
     "google_url": "https://maps.google.com/maps?cid=16269910598960331162",
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
   "reviews": [
+    {
+      "id": "AbFvOqmYNK2S9bj9s80lOFyi86zYhvjF6ll-x6vJrMGL3xejDH3ot5e0nTvpzIC-62R8_kO0fr_r",
+      "author": {
+        "name": "Ric arda",
+        "initial": "R",
+        "avatar_url": "avatars/157da6c42774adaf152d25eb99373cf2f479f517.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-02",
+      "date_display": "2 Dezember 2026",
+      "text": "super einführung, tolle erfahrung. jederzeit wieder.",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
     {
       "id": "AbFvOqk2mYQxxJSr2oJl90D6_nqQj_eZOLtDmN63b_tAsniHmoypkNNDHlnBBoprjoVtJYUpFvNCBQ",
       "author": {
