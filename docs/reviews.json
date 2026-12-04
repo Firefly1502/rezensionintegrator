@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T01:49:45Z",
+  "updated_at": "2026-12-04T03:59:54Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
@@ -3593,7 +3593,7 @@
     {
       "id": "AbFvOqluJHi3JA8Q4yPq4N3281TfueJ4VEpH3AVNdqBfDrsOrILQItqa8QQnBwesvATug1X7g9Ih",
       "author": {
-        "name": "thomas kempkens",
+        "name": "Thomas K.",
         "initial": "T",
         "avatar_url": "avatars/733b376af8cc0dff83c2f3bd488a7186ace537d4.jpg",
         "profile_url": null
