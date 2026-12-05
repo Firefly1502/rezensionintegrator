@@ -1,16 +1,34 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T03:59:54Z",
+  "updated_at": "2026-12-05T11:38:38Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
     "name": "Full Flight Sim - A320 Flugsimulator",
     "rating_avg": 5.0,
-    "rating_count": 322,
+    "rating_count": 323,
     "google_url": "https://maps.google.com/maps?cid=16269910598960331162",
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
   "reviews": [
+    {
+      "id": "AbFvOqngXlp1GOuJwbuXoK5XK09vY1qQgeBTgjWkKhni4DNZzRpINQUn4JTNmplLNJM1gpyh1Q6XrA",
+      "author": {
+        "name": "chmaucher",
+        "initial": "C",
+        "avatar_url": "avatars/ebfe3b1f13722b89f6000040fdb2bce6de3c74f1.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-04",
+      "date_display": "4 Dezember 2026",
+      "text": "Ich bin selbst Pilot auf A320, der Simulator ist wirklich beeindruckend gut, der Instructor macht eine tolle Einweisung und führt angepasst nach Vorkenntnis abwechslungsreich perfekt durch das Programm, auch für Kinder. Ganz große Empfehlung!",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
     {
       "id": "AbFvOqmYNK2S9bj9s80lOFyi86zYhvjF6ll-x6vJrMGL3xejDH3ot5e0nTvpzIC-62R8_kO0fr_r",
       "author": {
