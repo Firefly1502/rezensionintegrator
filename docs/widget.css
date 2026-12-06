@@ -200,6 +200,29 @@
 .ffs-gr-slider .nav-prev[disabled],
 .ffs-gr-slider .nav-next[disabled] { opacity: .3 !important; cursor: default; }
 
+/* Transparenzhinweis (§ 5b Abs. 3 UWG) — immer sichtbar unter den Karten.
+ * Default-Farbe #c9ccd1 für den schwarzen Abschnitt auf fullflightsim.de
+ * (Kontrast ca. 13:1). Override: FFS_WIDGET_CONFIG.disclaimerColor. */
+.ffs-gr-widget .ffs-gr-disclaimer {
+  display: block;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 .5rem;
+  color: var(--ffs-disclaimer-color, #c9ccd1);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5;
+  letter-spacing: normal;
+  text-align: center;
+  text-transform: none;
+  white-space: normal;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+  opacity: 1;
+}
+
 /* Karte */
 .review-card {
   position: relative;

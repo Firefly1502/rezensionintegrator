@@ -24,7 +24,10 @@
     maxReviews: 50,
     minRating: 4,
     lazyLoad: true,
-    reviewsUrl: null
+    reviewsUrl: null,
+    // Transparenzhinweis nach § 5b Abs. 3 UWG — wird immer unter den Karten gerendert.
+    disclaimerText: 'Die Bewertungen stammen aus unserem Google-Unternehmensprofil. Wir prüfen nicht, ob die Verfasser bei uns gebucht haben.',
+    disclaimerColor: '#c9ccd1'
   };
   let CFG = Object.assign({}, DEFAULTS, window.FFS_WIDGET_CONFIG || {});
 
@@ -156,6 +159,20 @@
       </header>`;
   }
 
+  // Pflichthinweis: leere/ungültige Overrides fallen auf den Standard zurück,
+  // damit der Hinweis nie versehentlich verschwindet.
+  function renderDisclaimer() {
+    const text = (typeof CFG.disclaimerText === 'string' && CFG.disclaimerText.trim())
+      ? CFG.disclaimerText.trim() : DEFAULTS.disclaimerText;
+    return `<p class="ffs-gr-disclaimer">${escapeHtml(text)}</p>`;
+  }
+
+  function applyDisclaimerColor(mount) {
+    const color = (typeof CFG.disclaimerColor === 'string' && CFG.disclaimerColor.trim())
+      ? CFG.disclaimerColor.trim() : DEFAULTS.disclaimerColor;
+    mount.style.setProperty('--ffs-disclaimer-color', color);
+  }
+
   function renderModal(review) {
     const reply = review.owner_reply
       ? `<div class="owner-reply"><strong>Antwort des Inhabers (${escapeHtml(review.owner_reply.date_iso || '')}):</strong><br>${escapeHtml(review.owner_reply.text)}</div>`
@@ -254,6 +271,7 @@
     mount.style.setProperty('--ffs-max-lines', String(CFG.maxLines));
     mount.style.setProperty('--ffs-star-size', CFG.starSize + 'px');
     mount.style.setProperty('--ffs-card-height', CFG.cardHeight > 0 ? CFG.cardHeight + 'px' : 'auto');
+    applyDisclaimerColor(mount);
     mount.innerHTML = `
       ${renderHeader(data.business)}
       <div class="ffs-gr-slider">
@@ -262,20 +280,23 @@
           ${data.reviews.map(renderCard).join('')}
         </div>
         <button class="nav-next" aria-label="Nächste Rezensionen" type="button">›</button>
-      </div>`;
+      </div>
+      ${renderDisclaimer()}`;
     const byId = new Map(data.reviews.map(r => [r.id, r]));
     bindSlider(mount, byId);
   }
 
   function renderSkeletonState(mount) {
     mount.classList.add('ffs-gr-widget');
+    applyDisclaimerColor(mount);
     mount.innerHTML = `
       <header class="ffs-gr-header">
         <span class="label">Rezensionen werden geladen…</span>
       </header>
       <div class="ffs-gr-slider">
         <div class="ffs-gr-track">${renderSkeleton()}</div>
-      </div>`;
+      </div>
+      ${renderDisclaimer()}`;
   }
 
   async function loadAndRender(mount) {
