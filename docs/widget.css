@@ -271,12 +271,6 @@
 .review-card .date { color: var(--ffs-muted); font-size: .8rem; }
 .review-card .rating-row { margin-bottom: .4rem; }
 .review-card .rating-row .stars { color: var(--ffs-star); font-size: var(--ffs-star-size); }
-.review-card .rating-row .verified {
-  display: inline-block;
-  vertical-align: middle;
-  margin-left: .3rem;
-  color: #4285F4;
-}
 .review-card .text {
   font-size: .9rem;
   line-height: 1.5;

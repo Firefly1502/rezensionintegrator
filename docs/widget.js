@@ -28,7 +28,7 @@
     // Transparenzhinweis nach § 5b Abs. 3 UWG — wird immer unter den Karten gerendert.
     // Platzhalter {rating}, {count}, {year} werden aus reviews.json gefüllt; Sätze mit
     // nicht auflösbaren Platzhaltern (z. B. im Ladezustand) entfallen.
-    disclaimerText: 'Die Bewertungen stammen aus unserem Google-Unternehmensprofil. Die Note {rating} ist der Durchschnitt aller {count} Bewertungen seit {year}. Wir prüfen nicht, ob die Verfasser bei uns gebucht haben.',
+    disclaimerText: '**Die Bewertungen stammen aus unserem Google-Unternehmensprofil. Die Note {rating} ist der Durchschnitt aller {count} Bewertungen seit {year}. Wir prüfen nicht, ob die Verfasser bei uns gebucht haben.',
     disclaimerColor: '#c9ccd1'
   };
   let CFG = Object.assign({}, DEFAULTS, window.FFS_WIDGET_CONFIG || {});
@@ -72,11 +72,6 @@
       <span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC04">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span>
     </span>`;
 
-  const VERIFIED_SVG = `
-    <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
-      <path fill="currentColor" d="M12 2 3 6v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V6l-9-4zm-2 15-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
-    </svg>`;
-
   function avatarColor(name) {
     // Simple hash → HSL
     let h = 0;
@@ -117,7 +112,6 @@
         </div>
         <div class="rating-row">
           <span class="stars" aria-label="${escapeHtml(String(review.rating))} von 5 Sternen">${starsFilled(review.rating)}</span>
-          ${review.verified ? `<span class="verified" title="Google-Nutzer">${VERIFIED_SVG}</span>` : ''}
         </div>
         <p class="text">${escapeHtml(review.text)}</p>
         <span class="read-more">Weiterlesen</span>
