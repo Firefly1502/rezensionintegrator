@@ -26,7 +26,9 @@
     lazyLoad: true,
     reviewsUrl: null,
     // Transparenzhinweis nach § 5b Abs. 3 UWG — wird immer unter den Karten gerendert.
-    disclaimerText: 'Die Bewertungen stammen aus unserem Google-Unternehmensprofil. Wir prüfen nicht, ob die Verfasser bei uns gebucht haben.',
+    // Platzhalter {rating}, {count}, {year} werden aus reviews.json gefüllt; Sätze mit
+    // nicht auflösbaren Platzhaltern (z. B. im Ladezustand) entfallen.
+    disclaimerText: 'Die Bewertungen stammen aus unserem Google-Unternehmensprofil. Die Note {rating} ist der Durchschnitt aller {count} Bewertungen seit {year}. Wir prüfen nicht, ob die Verfasser bei uns gebucht haben.',
     disclaimerColor: '#c9ccd1'
   };
   let CFG = Object.assign({}, DEFAULTS, window.FFS_WIDGET_CONFIG || {});
@@ -161,9 +163,38 @@
 
   // Pflichthinweis: leere/ungültige Overrides fallen auf den Standard zurück,
   // damit der Hinweis nie versehentlich verschwindet.
-  function renderDisclaimer() {
-    const text = (typeof CFG.disclaimerText === 'string' && CFG.disclaimerText.trim())
+  // Werte für die Platzhalter. allReviews = ungefilterte Liste aus reviews.json.
+  function disclaimerValues(business, allReviews) {
+    const v = {};
+    if (!business) return v;
+    const avg = Number(business.rating_avg);
+    const count = Number(business.rating_count);
+    if (isFinite(avg) && avg > 0) v.rating = avg.toFixed(1).replace('.', ',');
+    if (isFinite(count) && count > 0) {
+      // "über 300" statt exakter Zahl, damit der Text nicht täglich wechselt
+      v.count = (count >= 100 && count % 100 !== 0)
+        ? 'über ' + Math.floor(count / 100) * 100 : String(count);
+    }
+    // Jahr der ältesten Bewertung — nur wenn die Liste (nahezu) vollständig ist,
+    // sonst wäre "seit {year}" falsch (z. B. Places-API liefert nur 5 Reviews).
+    if (Array.isArray(allReviews) && count > 0 && allReviews.length >= count * 0.9) {
+      const years = allReviews
+        .map(r => parseInt(String(r.date_iso || '').slice(0, 4), 10))
+        .filter(y => y > 2000);
+      if (years.length) v.year = String(Math.min.apply(null, years));
+    }
+    return v;
+  }
+
+  function renderDisclaimer(values) {
+    const tpl = (typeof CFG.disclaimerText === 'string' && CFG.disclaimerText.trim())
       ? CFG.disclaimerText.trim() : DEFAULTS.disclaimerText;
+    const filled = tpl.replace(/\{(rating|count|year)\}/g,
+      (m, k) => (values && values[k] != null) ? values[k] : m);
+    // Sätze mit offenem Platzhalter weglassen
+    const sentences = filled.match(/[^.!?]+[.!?]*\s*/g) || [filled];
+    const text = sentences.filter(x => !/\{(rating|count|year)\}/.test(x)).join('').trim()
+      || DEFAULTS.disclaimerText.split('. ')[0] + '.';
     return `<p class="ffs-gr-disclaimer">${escapeHtml(text)}</p>`;
   }
 
@@ -281,7 +312,7 @@
         </div>
         <button class="nav-next" aria-label="Nächste Rezensionen" type="button">›</button>
       </div>
-      ${renderDisclaimer()}`;
+      ${renderDisclaimer(data.disclaimerValues)}`;
     const byId = new Map(data.reviews.map(r => [r.id, r]));
     bindSlider(mount, byId);
   }
@@ -310,9 +341,10 @@
         throw new Error('invalid schema');
       }
       let reviews = data.reviews;
+      const values = disclaimerValues(data.business, data.reviews);
       if (CFG.minRating > 1) reviews = reviews.filter(r => r.rating >= CFG.minRating);
       if (CFG.maxReviews > 0) reviews = reviews.slice(0, CFG.maxReviews);
-      renderWidget(mount, { ...data, reviews });
+      renderWidget(mount, { ...data, reviews, disclaimerValues: values });
     } catch (err) {
       console.warn('[ffs-gr-widget] failed to load:', err);
       mount.style.display = 'none';
