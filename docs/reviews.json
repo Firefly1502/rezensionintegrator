@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T11:34:19Z",
+  "updated_at": "2026-12-07T12:53:22Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
@@ -3046,7 +3046,7 @@
       "author": {
         "name": "Christian Sögtrop",
         "initial": "C",
-        "avatar_url": "avatars/173838dc0f690f2f77dc19f1f51bad01e26a9af4.jpg",
+        "avatar_url": "avatars/ba54edb7c1335d21b752556d1166abbca2330de5.jpg",
         "profile_url": null
       },
       "rating": 5,
