@@ -1,16 +1,52 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T12:53:22Z",
+  "updated_at": "2026-12-08T14:02:47Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
     "name": "Full Flight Sim - A320 Flugsimulator",
     "rating_avg": 5.0,
-    "rating_count": 323,
+    "rating_count": 325,
     "google_url": "https://maps.google.com/maps?cid=16269910598960331162",
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
   "reviews": [
+    {
+      "id": "AbFvOqmMKwadRMRtUwSgvVb7YSSjgU_0_4zk4pauBxGX6cpRK3hczKo_S8vu4ywGsrtjWE0mfbDA",
+      "author": {
+        "name": "Giuseppe",
+        "initial": "G",
+        "avatar_url": "avatars/000b4e22888ba5acdd5367ef888920f640c4eb78.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-08",
+      "date_display": "8 Dezember 2026",
+      "text": "Top-Einweisung im A320 Full Flight Simulator! Michael kennt jedes Detail und erklärt alles verständlich und mit viel Geduld. Uneingeschränkte Empfehlung.",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
+    {
+      "id": "AbFvOqk5T4pU_gAFBmkBaYhYVXCEOVfPGPRkcypiHwDFH8oXa-MqN4IYMzuuuI3R141PdtbT4KxMbw",
+      "author": {
+        "name": "Christian Polony",
+        "initial": "C",
+        "avatar_url": "avatars/8cec5b0dda3de283878eede7443c4412f1b3b1c1.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-08",
+      "date_display": "8 Dezember 2026",
+      "text": "wie auch beim letzten Mal ein absoluter Genuss.\nDer Simulator sticht gerade auch wegen der Motion heraus.\nDazu der nette \"Co\", welcher viel erklärt, Dinge zeigt und auf Wünsche eingeht.\nParkmöglichkeiten vor Ort.\nKann ich nur empfehlen",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
     {
       "id": "AbFvOqngXlp1GOuJwbuXoK5XK09vY1qQgeBTgjWkKhni4DNZzRpINQUn4JTNmplLNJM1gpyh1Q6XrA",
       "author": {
