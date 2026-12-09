@@ -1,16 +1,34 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T14:02:47Z",
+  "updated_at": "2026-12-09T16:08:40Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
     "name": "Full Flight Sim - A320 Flugsimulator",
     "rating_avg": 5.0,
-    "rating_count": 325,
+    "rating_count": 326,
     "google_url": "https://maps.google.com/maps?cid=16269910598960331162",
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
   "reviews": [
+    {
+      "id": "AbFvOqlU2RoePVzcDMdUPxHr_8d_9W7j_UN1alMXNW0sY0ZizyOMpLDJkyiM13JWh_MIjtQt97yEFQ",
+      "author": {
+        "name": "Constantin Schindler",
+        "initial": "C",
+        "avatar_url": "avatars/64e1a809aa17af466363d7e586acaa8901969005.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-08",
+      "date_display": "8 Dezember 2026",
+      "text": "(Übersetzt von Google) Ideal zur Vorbereitung auf die Sicherheitsüberprüfung einer Fluggesellschaft oder generell, um das Fliegen eines großen Flugzeugs zu erleben. Der Fluglehrer ist außerordentlich kompetent und gibt hervorragende Tipps.\n\n(Original)\nBrilliant for an airline screening preparation or generally for the experience of flying a large aircraft. The instructor is incredibly knowledgeable and offers great advice.",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
     {
       "id": "AbFvOqmMKwadRMRtUwSgvVb7YSSjgU_0_4zk4pauBxGX6cpRK3hczKo_S8vu4ywGsrtjWE0mfbDA",
       "author": {
