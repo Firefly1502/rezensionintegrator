@@ -1,16 +1,52 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T18:47:05Z",
+  "updated_at": "2026-12-15T22:47:55Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
     "name": "Full Flight Sim - A320 Flugsimulator",
     "rating_avg": 5.0,
-    "rating_count": 326,
+    "rating_count": 328,
     "google_url": "https://maps.google.com/maps?cid=16269910598960331162",
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
   "reviews": [
+    {
+      "id": "AbFvOqmoo6UZPZAuFlaz85zX5AgdFD-9YdQuN-ur5Iqa3eFmQZsGeY_pGFBhTTz0PGhLmDX2tNb4",
+      "author": {
+        "name": "Iason Rigas",
+        "initial": "I",
+        "avatar_url": "avatars/e4436f61894545f8de6edf38685304b894876a3c.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-15",
+      "date_display": "15 Dezember 2026",
+      "text": "(Übersetzt von Google) Super Simulation, fantastisches Erlebnis, danke Michael! Ich komme auf jeden Fall wieder.\n\n(Original)\nGreat sim, fantastic experience , thanks Michael! Will be certainly back",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
+    {
+      "id": "AbFvOqnD1h_WcOTZrl257DUKSI58U943wK0NmeJbJ8bLdlTZ3S0PstOYpjVv5arKg3VS84e7hY9kyA",
+      "author": {
+        "name": "Frank S",
+        "initial": "F",
+        "avatar_url": "avatars/45a37bc031653a879f4a2e786615d57262cabc7a.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-14",
+      "date_display": "14 Dezember 2026",
+      "text": "5 Sterne sollten eigentlich schon alles aussagen! Wer ein bisschen Kerosin in seinen Adern fließen hat, sollte unbedingt Michael und seinen Fullflight-Simulator aufsuchen! Top Top Top 🤩",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
     {
       "id": "AbFvOqlU2RoePVzcDMdUPxHr_8d_9W7j_UN1alMXNW0sY0ZizyOMpLDJkyiM13JWh_MIjtQt97yEFQ",
       "author": {
