@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:47:55Z",
+  "updated_at": "2026-12-16T14:03:04Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
     "name": "Full Flight Sim - A320 Flugsimulator",
     "rating_avg": 5.0,
-    "rating_count": 328,
+    "rating_count": 327,
     "google_url": "https://maps.google.com/maps?cid=16269910598960331162",
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
@@ -2015,27 +2015,6 @@
       "owner_reply": {
         "text": "Danke dir, Yannick – freut mich, dass der Flug so gut gefallen hat und die Betreuung gepasst hat! Das ist genau das, was ich anstrebe: realistisches Feeling kombiniert mit entspannter Atmosphäre. Komm gerne wieder!\n\nMichael (Inhaber Full Flight Sim)",
         "date_iso": "2026-05-11"
-      },
-      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
-    },
-    {
-      "id": "AbFvOqnfDJFViGhb2NjSWJXOM1hlQfaIHaY6iNGJpi9HupOZ-mqFafpNwmcfeW0qVjm8lpvArJGL2Q",
-      "author": {
-        "name": "Herbert Hansen",
-        "initial": "H",
-        "avatar_url": "avatars/4b1623aba40c18a477c266fcac0eadd422c76875.jpg",
-        "profile_url": null
-      },
-      "rating": 5,
-      "date_iso": "2026-05-06",
-      "date_display": "6 Mai 2026",
-      "text": "",
-      "language": null,
-      "verified": true,
-      "photos": [],
-      "owner_reply": {
-        "text": "Vielen Dank für die fünf Sterne – das freut mich sehr!\n\nMichael (Inhaber Full Flight Sim)",
-        "date_iso": "2026-05-06"
       },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
