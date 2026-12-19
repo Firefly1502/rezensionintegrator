@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T09:17:36Z",
+  "updated_at": "2026-12-19T08:58:02Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
     "name": "Full Flight Sim - A320 Flugsimulator",
     "rating_avg": 5.0,
-    "rating_count": 327,
+    "rating_count": 328,
     "google_url": "https://maps.google.com/maps?cid=16269910598960331162",
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
@@ -48,6 +48,24 @@
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
+      "id": "AbFvOqk5T4pU_gAFBmkBaYhYVXCEOVfPGPRkcypiHwDFH8oXa-MqN4IYMzuuuI3R141PdtbT4KxMbw",
+      "author": {
+        "name": "Christian Polony",
+        "initial": "C",
+        "avatar_url": "avatars/8cec5b0dda3de283878eede7443c4412f1b3b1c1.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-08",
+      "date_display": "8 Dezember 2026",
+      "text": "Auch beim zweiten Besuch war das Flugsimulator-Erlebnis wieder ein absolutes Highlight!\n\nWährend beim ersten Mal noch die Grundlagen im Vordergrund standen, vieles ausführlich erklärt wurde und wir jederzeit Unterstützung erhielten, wollten wir dieses Mal den Schwierigkeitsgrad etwas erhöhen. Auf unsere individuellen Wünsche wurde hervorragend eingegangen, sodass wir uns unter anderem an einem Visual Approach bei fortgeschrittener Abenddämmerung versuchten und einen anderen Flughafen anflogen.\n\nBesonders positiv finde ich, dass das Erlebnis individuell an die Vorkenntnisse und Wünsche angepasst wird. Dadurch bleibt es auch bei einem erneuten Besuch spannend und abwechslungsreich.\n\nEs hat wieder wahnsinnig viel Spaß gemacht und war sicherlich nicht unser letzter Besuch!\n\nEine absolute Empfehlung für alle, die sich für die Fliegerei begeistern oder einfach mal selbst im Cockpit Platz nehmen möchten!",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
+    {
       "id": "AbFvOqlU2RoePVzcDMdUPxHr_8d_9W7j_UN1alMXNW0sY0ZizyOMpLDJkyiM13JWh_MIjtQt97yEFQ",
       "author": {
         "name": "Constantin Schindler",
@@ -77,24 +95,6 @@
       "date_iso": "2026-12-08",
       "date_display": "8 Dezember 2026",
       "text": "Top-Einweisung im A320 Full Flight Simulator! Michael kennt jedes Detail und erklärt alles verständlich und mit viel Geduld. Uneingeschränkte Empfehlung.",
-      "language": null,
-      "verified": true,
-      "photos": [],
-      "owner_reply": null,
-      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
-    },
-    {
-      "id": "AbFvOqk5T4pU_gAFBmkBaYhYVXCEOVfPGPRkcypiHwDFH8oXa-MqN4IYMzuuuI3R141PdtbT4KxMbw",
-      "author": {
-        "name": "Christian Polony",
-        "initial": "C",
-        "avatar_url": "avatars/8cec5b0dda3de283878eede7443c4412f1b3b1c1.jpg",
-        "profile_url": null
-      },
-      "rating": 5,
-      "date_iso": "2026-12-08",
-      "date_display": "8 Dezember 2026",
-      "text": "wie auch beim letzten Mal ein absoluter Genuss.\nDer Simulator sticht gerade auch wegen der Motion heraus.\nDazu der nette \"Co\", welcher viel erklärt, Dinge zeigt und auf Wünsche eingeht.\nParkmöglichkeiten vor Ort.\nKann ich nur empfehlen",
       "language": null,
       "verified": true,
       "photos": [],
@@ -2019,6 +2019,27 @@
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
+      "id": "AbFvOqnfDJFViGhb2NjSWJXOM1hlQfaIHaY6iNGJpi9HupOZ-mqFafpNwmcfeW0qVjm8lpvArJGL2Q",
+      "author": {
+        "name": "Herbert Hansen",
+        "initial": "H",
+        "avatar_url": "avatars/4b1623aba40c18a477c266fcac0eadd422c76875.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-05-06",
+      "date_display": "6 Mai 2026",
+      "text": "",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": {
+        "text": "Vielen Dank für die fünf Sterne – das freut mich sehr!\n\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-05-06"
+      },
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
+    {
       "id": "AbFvOqmaVZe20mELUzFjexItrYP4prdhioYLDT5vGrWnSQCj8qpHW3fQmx_D0MZtmsWm1V8OZbUG",
       "author": {
         "name": "elvisgjergji",
@@ -3919,7 +3940,7 @@
       "rating": 5,
       "date_iso": "2025-10-03",
       "date_display": "3 Oktober 2025",
-      "text": "Hier zu fliegen ist jedes Mal ein Erlebnis. Bei jedem Besuch bekommt man was neues gezeigt und erklärt, daher wird es nie langweilig und die Zeit rennt.",
+      "text": "Wieder viel Spaß im Simulator gehabt. Michael kann einfach super erklären und die Stunden kommen einem wie Minuten vor. Leider. Daher gleich den nä. Flug im Simulator buchen 😉",
       "language": null,
       "verified": true,
       "photos": [],
