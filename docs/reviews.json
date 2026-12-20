@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T08:58:02Z",
+  "updated_at": "2026-12-20T09:07:09Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
@@ -11,6 +11,24 @@
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
   "reviews": [
+    {
+      "id": "AbFvOqnWeeD2CrETqjHtzY_OT9b5XxkAFGfr9E2-ABowOHQWs8VJfy0fiKc1v31XKweFsFS_duft",
+      "author": {
+        "name": "Nikola Bratic",
+        "initial": "N",
+        "avatar_url": "avatars/f536842f4c0a7e1644df1eedbccacaf01a6cc9a5.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-19",
+      "date_display": "19 Dezember 2026",
+      "text": "",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
     {
       "id": "AbFvOqmoo6UZPZAuFlaz85zX5AgdFD-9YdQuN-ur5Iqa3eFmQZsGeY_pGFBhTTz0PGhLmDX2tNb4",
       "author": {
@@ -843,11 +861,11 @@
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
-      "id": "AbFvOqkYQIVskfy4XKeTJ8tSt783uXVapOIhG33yrsy5FqoD5WHS9-1s9Up24VRaubhtnVkh3umktw",
+      "id": "AbFvOql9FjZnFCe6893bKvq_tz04JHZyzkSYHdYXw_jfjCCQO1sczHbJxo9Se8JkgIn0C_WTuuKsYQ",
       "author": {
-        "name": "Jan Woschinski",
-        "initial": "J",
-        "avatar_url": "avatars/ccb1cb8c5767227d8369c732e7b858c2f0e031d1.jpg",
+        "name": "MA_______",
+        "initial": "M",
+        "avatar_url": "avatars/e6849fd6bf622a2bd904c1c498c99616e4670c81.jpg",
         "profile_url": null
       },
       "rating": 5,
@@ -2015,27 +2033,6 @@
       "owner_reply": {
         "text": "Danke dir, Yannick – freut mich, dass der Flug so gut gefallen hat und die Betreuung gepasst hat! Das ist genau das, was ich anstrebe: realistisches Feeling kombiniert mit entspannter Atmosphäre. Komm gerne wieder!\n\nMichael (Inhaber Full Flight Sim)",
         "date_iso": "2026-05-11"
-      },
-      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
-    },
-    {
-      "id": "AbFvOqnfDJFViGhb2NjSWJXOM1hlQfaIHaY6iNGJpi9HupOZ-mqFafpNwmcfeW0qVjm8lpvArJGL2Q",
-      "author": {
-        "name": "Herbert Hansen",
-        "initial": "H",
-        "avatar_url": "avatars/4b1623aba40c18a477c266fcac0eadd422c76875.jpg",
-        "profile_url": null
-      },
-      "rating": 5,
-      "date_iso": "2026-05-06",
-      "date_display": "6 Mai 2026",
-      "text": "",
-      "language": null,
-      "verified": true,
-      "photos": [],
-      "owner_reply": {
-        "text": "Vielen Dank für die fünf Sterne – das freut mich sehr!\n\nMichael (Inhaber Full Flight Sim)",
-        "date_iso": "2026-05-06"
       },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
