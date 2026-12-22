@@ -1,16 +1,37 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:15:17Z",
+  "updated_at": "2026-12-22T09:56:11Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
     "name": "Full Flight Sim - A320 Flugsimulator",
     "rating_avg": 5.0,
-    "rating_count": 328,
+    "rating_count": 329,
     "google_url": "https://maps.google.com/maps?cid=16269910598960331162",
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
   "reviews": [
+    {
+      "id": "AbFvOqm3adG1NQ53tN6h6ztwIVQUWAQlEvzEXAXTCJPUZO0Sx16nKpeth2ZcRY4vTr37yYu-lfJZbQ",
+      "author": {
+        "name": "Vitali Deske",
+        "initial": "V",
+        "avatar_url": "avatars/d19728e4b515434fe67dfcd7fa7fb1dfc2f5bb3d.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-21",
+      "date_display": "21 Dezember 2026",
+      "text": "Flight90 - Full Motion in Griesheim war ein absolutes Erlebnis! Der Flugsimulator war top ausgestattet, die Technik lief reibungslos und das Personal war super freundlich und kompetent. Wir hatten ein unvergessliches Erlebnis und würden den Simulator jederzeit wieder buchen. 5 Sterne!",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": {
+        "text": "Danke dir, Vitali – freut mich, dass Euch alles inkl. Ausflug in den Vogelsbergkreis so gut gefallen hat. Gerne bis bald wieder. \n\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-12-21"
+      },
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
     {
       "id": "AbFvOqnWeeD2CrETqjHtzY_OT9b5XxkAFGfr9E2-ABowOHQWs8VJfy0fiKc1v31XKweFsFS_duft",
       "author": {
@@ -26,7 +47,10 @@
       "language": null,
       "verified": true,
       "photos": [],
-      "owner_reply": null,
+      "owner_reply": {
+        "text": "Thank you Nikola! 🙏\n\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-12-21"
+      },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
@@ -44,7 +68,10 @@
       "language": null,
       "verified": true,
       "photos": [],
-      "owner_reply": null,
+      "owner_reply": {
+        "text": "Thanks, Iason – glad you enjoyed it! Looking forward to seeing you again.\n\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-12-21"
+      },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
@@ -62,7 +89,10 @@
       "language": null,
       "verified": true,
       "photos": [],
-      "owner_reply": null,
+      "owner_reply": {
+        "text": "Danke dir, Frank melde mich sobald es Neuerungen gibt !\n\nKomm gerne wieder.\n\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-12-21"
+      },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
@@ -80,7 +110,10 @@
       "language": null,
       "verified": true,
       "photos": [],
-      "owner_reply": null,
+      "owner_reply": {
+        "text": "Danke dir, Christian! Freut mich, dass du beim zweiten Mal genauso viel Spaß hattest – und dass sich die individuellen Anpassungen gelohnt haben. Visual Approach bei Dämmerung ist eine schöne Herausforderung. Gerne bis bald wieder!\n\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-12-21"
+      },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
@@ -98,7 +131,10 @@
       "language": null,
       "verified": true,
       "photos": [],
-      "owner_reply": null,
+      "owner_reply": {
+        "text": "Vielen Dank Constantin, und weiterhin viel Erfolg auf deinem Weg ins Cockpit !!!!\n\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-12-21"
+      },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
@@ -116,7 +152,10 @@
       "language": null,
       "verified": true,
       "photos": [],
-      "owner_reply": null,
+      "owner_reply": {
+        "text": "Danke dir, Giuseppe. Weiterhin viel Erfolg !!!\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-12-21"
+      },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
@@ -134,7 +173,10 @@
       "language": null,
       "verified": true,
       "photos": [],
-      "owner_reply": null,
+      "owner_reply": {
+        "text": "Danke dir, Ch., das freut mich besonders, dass dir der Simulator als A320-Cpt. so gut gefallen hat !!!\n\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-12-21"
+      },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
@@ -152,7 +194,10 @@
       "language": null,
       "verified": true,
       "photos": [],
-      "owner_reply": null,
+      "owner_reply": {
+        "text": "Danke dir, Ricarda ! Super geflogen und viel Erfolg auf Eurem weiteren Weg !!!\n\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-12-21"
+      },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
@@ -170,7 +215,10 @@
       "language": null,
       "verified": true,
       "photos": [],
-      "owner_reply": null,
+      "owner_reply": {
+        "text": "Danke dir, Christian – freut mich, dass dir die Session gefallen hat!\n\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-12-21"
+      },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
@@ -188,7 +236,10 @@
       "language": null,
       "verified": true,
       "photos": [],
-      "owner_reply": null,
+      "owner_reply": {
+        "text": "Danke dir, Bayram – freut mich, dass die Session so gut gelaufen ist und das Cockpit sowie die Betreuung gepasst haben. Komm gerne wieder!\n\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-12-21"
+      },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
@@ -206,7 +257,10 @@
       "language": null,
       "verified": true,
       "photos": [],
-      "owner_reply": null,
+      "owner_reply": {
+        "text": "Liebe Katrin,\n\nvielen Dank für die fünf Sterne – freut mich sehr, dass dir die Session so gut gefallen hat und die Erklärungen gepasst haben. Schön, dass du dich von Anfang an gut aufgehoben gefühlt hast.\n\nKomm gerne wieder!\n\nMichael (Inhaber Full Flight Sim)",
+        "date_iso": "2026-12-21"
+      },
       "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
     },
     {
