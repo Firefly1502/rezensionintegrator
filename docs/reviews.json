@@ -1,16 +1,52 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T09:56:11Z",
+  "updated_at": "2026-12-23T09:42:01Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
     "name": "Full Flight Sim - A320 Flugsimulator",
     "rating_avg": 5.0,
-    "rating_count": 329,
+    "rating_count": 331,
     "google_url": "https://maps.google.com/maps?cid=16269910598960331162",
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
   "reviews": [
+    {
+      "id": "AbFvOqmKgu9ZuWtrwywDswwYOeUU1rILFDgDvTcR45VWWyh_UIkTTud8og8g19S1i26BC-TY2qgZ",
+      "author": {
+        "name": "Patrick Ludolph",
+        "initial": "P",
+        "avatar_url": "avatars/e194f037e284220b43bac98fa8232a04ae2aa2cf.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-22",
+      "date_display": "22 Dezember 2026",
+      "text": "⭐⭐⭐⭐⭐ Absolut empfehlenswert!\nEin rundum tolles Erlebnis im Flugsimulator in Griesheim! Eine äußerst professionelle, freundliche und kompetente Einweisung, bei der alles verständlich erklärt wurde. Die Betreuung war hervorragend und ließ keine Fragen offen. Vom ersten Moment an hat man sich bestens aufgehoben gefühlt.\nEin unvergessliches Erlebnis – jederzeit wieder! Klare 5 Sterne! ⭐⭐⭐⭐⭐",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
+    {
+      "id": "AbFvOqkZhDdBRcBE9JpvaJA9LzH7J-HQr1_qodTi3K9b9ntluLYpXVUf4U5BEB4v37JHqWHoEIVP",
+      "author": {
+        "name": "H. Schleicher",
+        "initial": "H",
+        "avatar_url": "avatars/8dba7bfce586deba3ce961c8e7ba5fcee096ddff.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-22",
+      "date_display": "22 Dezember 2026",
+      "text": "Es war eine wunderbare Erfahrung. Von der Buchung bis zur Umsetzung – wirklich alles top, und man könnte es nicht besser machen. Mein Mann hat schon mehrere Simulatorflüge gemacht, aber dieser war etwas ganz Besonderes. Er war sehr begeistert. Mit viel Wissen und Freude wird alles erklärt und durchgeführt. Wir kommen gerne wieder und können es nur jedem empfehlen, hier zu buchen. Vielen herzlichen Dank für das tolle Erlebnis.",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
     {
       "id": "AbFvOqm3adG1NQ53tN6h6ztwIVQUWAQlEvzEXAXTCJPUZO0Sx16nKpeth2ZcRY4vTr37yYu-lfJZbQ",
       "author": {
