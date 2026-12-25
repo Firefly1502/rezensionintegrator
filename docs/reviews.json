@@ -1,16 +1,34 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T09:57:43Z",
+  "updated_at": "2026-12-25T10:00:53Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
     "name": "Full Flight Sim - A320 Flugsimulator",
     "rating_avg": 5.0,
-    "rating_count": 331,
+    "rating_count": 332,
     "google_url": "https://maps.google.com/maps?cid=16269910598960331162",
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
   "reviews": [
+    {
+      "id": "AbFvOqki5PAfeY_uJVA8heRUVRj4UfRSdcls3RN62ctuVYtmBxckzyFBPA7HvRtJB91SIahvTgTMGQ",
+      "author": {
+        "name": "Neco8582",
+        "initial": "N",
+        "avatar_url": "avatars/40700ab7f926540750a0dc9eb0f6ccfdabe483e8.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-24",
+      "date_display": "24 Dezember 2026",
+      "text": "⭐⭐⭐⭐⭐\n\nEin unvergessliches Erlebnis! Der Full-Motion-Flugsimulator ist absolut beeindruckend und vermittelt ein unglaublich realistisches Fluggefühl. Besonders hervorheben möchte ich die freundliche und professionelle Betreuung. Alles wurde verständlich erklärt und man hat sich von Anfang an sehr wohlgefühlt.\n\nDie 60 Minuten sind wie im Flug vergangen. Für jeden, der sich für die Luftfahrt begeistert oder einfach etwas Außergewöhnliches erleben möchte, eine absolute Empfehlung!\n\nVielen Dank für dieses tolle Erlebnis. Ich komme gerne wieder!",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
     {
       "id": "AbFvOqmKgu9ZuWtrwywDswwYOeUU1rILFDgDvTcR45VWWyh_UIkTTud8og8g19S1i26BC-TY2qgZ",
       "author": {
