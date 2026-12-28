@@ -1,16 +1,34 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T09:56:53Z",
+  "updated_at": "2026-12-28T10:59:35Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
     "name": "Full Flight Sim - A320 Flugsimulator",
     "rating_avg": 5.0,
-    "rating_count": 333,
+    "rating_count": 334,
     "google_url": "https://maps.google.com/maps?cid=16269910598960331162",
     "write_review_url": "https://search.google.com/local/writereview?placeid=ChIJZybyS393vUcRmrlk8nxVyuE"
   },
   "reviews": [
+    {
+      "id": "AbFvOqmefsR1b1bKkBwbU7Rz8ocsRzGV9UZ2aNQgvO5zDBdiTca4YABW7nitJN9Vi6Z7DJgFTQo3Ug",
+      "author": {
+        "name": "F. Barnebums",
+        "initial": "F",
+        "avatar_url": "avatars/43558b4ec5b5932af3fa75f08db6f6279c4a7544.jpg",
+        "profile_url": null
+      },
+      "rating": 5,
+      "date_iso": "2026-12-27",
+      "date_display": "27 Dezember 2026",
+      "text": "Es wurde alles super erklärt, Starten und Laden durfte man selbst machen. Herr Schneider hat einen super Job gemacht. Mir hat es sehr viel Spass gemacht, und ich werde es wiederholen !",
+      "language": null,
+      "verified": true,
+      "photos": [],
+      "owner_reply": null,
+      "source_url": "https://maps.google.com/maps?cid=16269910598960331162"
+    },
     {
       "id": "AbFvOqmeH3_Djonenk1XUIo_99IiFIhEgglY0Tbo9y3Dj5vjudXrYB52Z_HKLu-txSUyZ6DLxlo1zw",
       "author": {
