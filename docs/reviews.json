@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T10:49:13Z",
+  "updated_at": "2027-01-02T10:00:42Z",
   "source": "business_api",
   "business": {
     "place_id": "ChIJZybyS393vUcRmrlk8nxVyuE",
@@ -4490,9 +4490,9 @@
     {
       "id": "AbFvOqkQ4QTG1j__j4TqIAvL5Y0gQgxgRLNdrCVJAv2d9HYInRixjotJXIRhSJim8laG4qNPvb3uug",
       "author": {
-        "name": "Matthias",
-        "initial": "M",
-        "avatar_url": "avatars/3b2b85a6ae83f4f8314ef19970a69de8680fb7fd.jpg",
+        "name": "Ein Google-Nutzer",
+        "initial": "E",
+        "avatar_url": "avatars/e4eab2b2eb1b2a781a5705e97d874a39dce1d7f9.jpg",
         "profile_url": null
       },
       "rating": 5,
